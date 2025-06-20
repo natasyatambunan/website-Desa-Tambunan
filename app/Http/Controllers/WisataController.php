@@ -90,9 +90,8 @@ class WisataController extends Controller
         if ($request->hasFile('image')) {
             $image = $request->file('image');
             $base64Image = base64_encode(file_get_contents($image));
-            $request->image = $base64Image;
-            $request->save();
-        }
+            $wisata->update(['image' => $base64Image]);
+}
 
         return redirect()->route('wisata')->with('success', 'Wisata/Budaya berhasil diperbarui.');
     }

@@ -39,7 +39,7 @@ class UMKMController extends Controller
         $fields = $request->validate([
             'title'=>['required', 'max:255'],
             'body'=>['required'],
-            'image'=>['nullable','image','mimes:jpeg, png, jpg','max:2048' ],
+            'image'=>['nullable','image','mimes:jpeg, png, jpg' ],
             'type' => ['required', 'string', 'max:255'],
             'address'=> ['required', 'string', 'max:255'],
         ]);

@@ -43,7 +43,6 @@
       <div class="d-flex justify-content-between align-items-center">
         <div class="d-none d-md-flex gap-3">
           <span><i class="bi bi-envelope me-2"></i>desatambunan@gmail.com</span>
-          <span><i class="bi bi-phone me-2"></i>+62 123 4567 8910</span>
         </div>
       </div>
     </div>
@@ -55,7 +54,7 @@
     <!-- Brand with better spacing and hover effect -->
     <a class="navbar-brand p-0" href="{{ route('home') }}">
       <h1 class="text-primary m-0 d-flex align-items-center" style="font-size: 1.8rem; transition: all 0.3s ease;">
-        <i class="bi bi-house-heart-fill me-2"></i>Desa <span class="fw-bold">Tambunan</span>
+        Desa <span class="fw-bold">Tambunan</span>
       </h1>
     </a>
     
@@ -177,9 +176,8 @@
         <div class="col-lg-3 col-md-6 mb-4">
           <h5 class="text-uppercase mb-4">Kontak Kami</h5>
           <ul class="list-unstyled">
-            <li class="mb-2"><i class="bi bi-geo-alt me-2"></i> Jl. Desa Tambunan, Kec. Tambunan</li>
-            <li class="mb-2"><i class="bi bi-envelope me-2"></i> desatambunan@example.com</li>
-            <li class="mb-2"><i class="bi bi-phone me-2"></i> +62 123 4567 8910</li>
+            <li class="mb-2"><i class="bi bi-geo-alt me-2"></i> Desa Tambunan, Kec. Balige, Kab. Toba Samosir, Sumatera Utara, Indonesia</li>
+            <li class="mb-2"><i class="bi bi-envelope me-2"></i> desatambunan@gmail.com</li>
           </ul>
         </div>
       
